@@ -1,0 +1,12 @@
+Component,Verification Command
+Endstops,QUERY_ENDSTOPS
+Probe Trigger,QUERY_PROBE
+Probe Pin,BLTOUCH_DEBUG COMMAND=pin_down / pin_up
+X Motor,STEPPER_BUZZ STEPPER=stepper_x
+Y Motor,STEPPER_BUZZ STEPPER=stepper_y
+Z Motor (L),STEPPER_BUZZ STEPPER=stepper_z
+Z Motor (R),STEPPER_BUZZ STEPPER=stepper_z1
+Filament,QUERY_FILAMENT_SENSOR SENSOR=filament_sensor
+Probe Accuracy,PROBE_ACCURACY
+Dual Z Align,Z_TILT_ADJUST
+Bed Mesh,BED_MESH_CALIBRATE
